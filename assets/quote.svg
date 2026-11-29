@@ -7,7 +7,7 @@
     .quote { font-size: 14px; font-weight: 400; fill: #e6edf3; }
   </style>
   <text x="22" y="30" class="title">Quote of the day</text>
-  <text x="22" y="58" class="quote">No one can give you wiser advice than yourself.</text>
+  <text x="22" y="58" class="quote">Let the good of the people be the supreme law.</text>
   <text x="22" y="106" class="label">Cicero</text>
-  <text x="498" y="106" class="label" text-anchor="end">day 332 of 365</text>
+  <text x="498" y="106" class="label" text-anchor="end">day 333 of 365</text>
 </svg>
