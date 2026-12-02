@@ -159,10 +159,13 @@ function topLangsCard(totals, minHeight = 0) {
 
 // ---- Quote of the day (day-of-year -> fixed quote, no randomness) ----
 
+// Day of the year in Brazil time, so the quote turns over at midnight there.
 function dayOfYear(date) {
-  const start = Date.UTC(date.getUTCFullYear(), 0, 1);
-  const diff = Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) - start;
-  return Math.floor(diff / 86400000) + 1;
+  const [y, m, d] = date
+    .toLocaleDateString("en-CA", { timeZone: "America/Sao_Paulo" })
+    .split("-")
+    .map(Number);
+  return Math.floor((Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 1)) / 86400000) + 1;
 }
 
 function wrapText(text, maxChars) {
