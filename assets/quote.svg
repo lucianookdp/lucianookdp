@@ -7,8 +7,8 @@
     .quote { font-size: 14px; font-weight: 400; fill: #e6edf3; }
   </style>
   <text x="22" y="30" class="title">Quote of the day</text>
-  <text x="22" y="58" class="quote">In a completely rational society, the best of us would be</text>
-  <text x="22" y="80" class="quote">teachers.</text>
-  <text x="22" y="110" class="label">Lee Iacocca</text>
-  <text x="498" y="110" class="label" text-anchor="end">day 340 of 365</text>
+  <text x="22" y="58" class="quote">You have to be able to control the fear and the greed that</text>
+  <text x="22" y="80" class="quote">exists in all of us.</text>
+  <text x="22" y="110" class="label">Jim Rogers</text>
+  <text x="498" y="110" class="label" text-anchor="end">day 341 of 365</text>
 </svg>
