@@ -7,8 +7,8 @@
     .quote { font-size: 14px; font-weight: 400; fill: #e6edf3; }
   </style>
   <text x="22" y="30" class="title">Quote of the day</text>
-  <text x="22" y="58" class="quote">It takes 20 years to build a reputation and five minutes to</text>
-  <text x="22" y="80" class="quote">ruin it.</text>
+  <text x="22" y="58" class="quote">In the business world, the rearview mirror is always clearer</text>
+  <text x="22" y="80" class="quote">than the windshield.</text>
   <text x="22" y="110" class="label">Warren Buffett</text>
-  <text x="498" y="110" class="label" text-anchor="end">day 346 of 365</text>
+  <text x="498" y="110" class="label" text-anchor="end">day 347 of 365</text>
 </svg>
