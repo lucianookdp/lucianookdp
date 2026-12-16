@@ -7,8 +7,8 @@
     .quote { font-size: 14px; font-weight: 400; fill: #e6edf3; }
   </style>
   <text x="22" y="30" class="title">Quote of the day</text>
-  <text x="22" y="58" class="quote">You only have to do a very few things right in your life so</text>
-  <text x="22" y="80" class="quote">long as you don&#39;t do too many things wrong.</text>
+  <text x="22" y="58" class="quote">Do not save what is left after spending; instead spend what is</text>
+  <text x="22" y="80" class="quote">left after saving.</text>
   <text x="22" y="110" class="label">Warren Buffett</text>
-  <text x="498" y="110" class="label" text-anchor="end">day 349 of 365</text>
+  <text x="498" y="110" class="label" text-anchor="end">day 350 of 365</text>
 </svg>
