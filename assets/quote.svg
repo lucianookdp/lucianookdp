@@ -7,8 +7,8 @@
     .quote { font-size: 14px; font-weight: 400; fill: #e6edf3; }
   </style>
   <text x="22" y="30" class="title">Quote of the day</text>
-  <text x="22" y="58" class="quote">Someone once told me that New York real estate was the best</text>
-  <text x="22" y="80" class="quote">investment in the world. He was wrong.</text>
+  <text x="22" y="58" class="quote">Time is the friend of the wonderful business, the enemy of the</text>
+  <text x="22" y="80" class="quote">mediocre.</text>
   <text x="22" y="110" class="label">Warren Buffett</text>
-  <text x="498" y="110" class="label" text-anchor="end">day 355 of 365</text>
+  <text x="498" y="110" class="label" text-anchor="end">day 356 of 365</text>
 </svg>
